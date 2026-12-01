@@ -1,7 +1,7 @@
 const scope=new URL(self.registration.scope);
 const prefix="leon-reader-lite:"+scope.pathname+":";
-const name=prefix+"e7e3119df6ec5b18";
-const files=["lite.html","covers/thumb-f8c7dec3c3200ad7.webp","covers/thumb-c494e4cab98e5f22.webp","covers/thumb-cc41b1980483cbbd.webp"].map(p=>new URL(p,scope).href);
+const name=prefix+"beaa534de44a200f";
+const files=["lite.html","covers/thumb-a763e3500e4cd7ad.webp","covers/thumb-22bde3ba752e912d.webp","covers/thumb-ea9ae4c33e8aa93b.webp"].map(p=>new URL(p,scope).href);
 self.addEventListener("install",e=>e.waitUntil((async()=>{
  const cache=await caches.open(name);
  await cache.addAll(files.map(url=>new Request(url,{cache:"reload"})));
